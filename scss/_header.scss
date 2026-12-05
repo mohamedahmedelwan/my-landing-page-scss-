@@ -1,0 +1,40 @@
+
+.header {
+  padding: 25px 0;
+  border-bottom: 1px solid #ffffff12;
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: $primary;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 30px;
+
+    a {
+      color: $text-muted;
+      transition: $transition;
+
+      &:hover {
+        color: $primary;
+      }
+    }
+  }
+
+  .menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+  }
+}

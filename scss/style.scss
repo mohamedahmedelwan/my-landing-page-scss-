@@ -1,0 +1,48 @@
+
+@import "variables";
+@import "reset";
+@import "header";
+@import "hero";
+@import "services";
+@import "footer";
+
+// Responsive Design
+
+@media (max-width: 768px) {
+  .header {
+    .menu-btn {
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 75px;
+      left: 5%;
+      width: 90%;
+      padding: 20px;
+      background: $bg-card;
+      border-radius: 10px;
+      flex-direction: column;
+      z-index: 10;
+
+      &.active {
+        display: flex;
+      }
+    }
+  }
+
+  .hero {
+    padding: 70px 0;
+
+    .hero-content {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .services {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}
